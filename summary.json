@@ -1,0 +1,43 @@
+{
+  "hardware": {
+    "python": "3.13.18",
+    "torch": "2.16.0+cu132",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.5",
+    "device": "cpu",
+    "cpu_threads": 2,
+    "ram": "8.4 GB",
+    "benign_frac": 0.4
+  },
+  "n_features": 65,
+  "split_sizes": {
+    "train": 735471,
+    "val": 158131,
+    "test": 144910
+  },
+  "shift_rows": 104367,
+  "lr_C": 10.0,
+  "hgb_params": {
+    "max_depth": 12,
+    "learning_rate": 0.2,
+    "min_samples_leaf": 200
+  },
+  "mlp_lr": 0.003,
+  "mlp_wd": 0.0001,
+  "mlp_params": 166657,
+  "pos_weight": 2.0562615315569888,
+  "thresholds": {
+    "LogReg": 0.6912161073088641,
+    "HistGB": [
+      0.0017720163639547094,
+      0.001875772046550371,
+      0.002324378088079278
+    ],
+    "MLP": [
+      0.1545985450595593,
+      0.10302095390856227,
+      0.10787794452160222
+    ]
+  },
+  "case1_label": "Infiltration"
+}
