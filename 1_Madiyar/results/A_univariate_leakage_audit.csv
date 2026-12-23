@@ -1,0 +1,66 @@
+feature,AUC_train,AUC_val,AUC_shift,train_minus_shift
+Bwd Packet Length Std,0.863,0.859,0.596,0.267
+Fwd IAT Std,0.853,0.881,0.567,0.287
+Flow IAT Std,0.847,0.888,0.536,0.312
+Fwd IAT Max,0.845,0.879,0.529,0.316
+Flow IAT Max,0.843,0.882,0.658,0.185
+Fwd IAT Mean,0.836,0.873,0.534,0.302
+Flow Packets/s,0.827,0.873,0.651,0.176
+Fwd Packets/s,0.826,0.871,0.649,0.177
+Flow IAT Mean,0.822,0.87,0.649,0.173
+Fwd IAT Total,0.81,0.835,0.517,0.293
+Max Packet Length,0.808,0.807,0.85,-0.042
+Flow Duration,0.807,0.837,0.673,0.134
+Packet Length Variance,0.806,0.805,0.81,-0.004
+Packet Length Std,0.806,0.805,0.81,-0.004
+Packet Length Mean,0.801,0.8,0.882,-0.082
+Bwd Packet Length Max,0.799,0.792,0.813,-0.014
+Average Packet Size,0.798,0.796,0.88,-0.082
+Bwd Packet Length Mean,0.794,0.789,0.818,-0.023
+Avg Bwd Segment Size,0.794,0.789,0.818,-0.023
+Bwd Packet Length Min,0.783,0.785,0.665,0.118
+Bwd Packets/s,0.783,0.825,0.663,0.12
+Subflow Bwd Bytes,0.767,0.763,0.817,-0.05
+Total Length of Bwd Packets,0.767,0.763,0.817,-0.05
+Idle Max,0.763,0.814,0.511,0.252
+Idle Mean,0.762,0.813,0.511,0.252
+Idle Min,0.76,0.81,0.51,0.25
+Fwd Packet Length Min,0.752,0.757,0.752,0.0
+Min Packet Length,0.751,0.76,0.748,0.003
+Bwd IAT Std,0.737,0.743,0.618,0.12
+Protocol,0.736,0.739,0.75,-0.014
+Fwd Header Length,0.736,0.752,0.528,0.208
+Subflow Fwd Packets,0.727,0.738,0.554,0.172
+Total Fwd Packets,0.727,0.738,0.554,0.172
+Fwd Packet Length Std,0.699,0.703,0.563,0.136
+Bwd IAT Max,0.69,0.7,0.653,0.037
+Bwd IAT Mean,0.686,0.697,0.648,0.037
+Bwd IAT Total,0.673,0.682,0.665,0.008
+Bwd Header Length,0.669,0.671,0.657,0.012
+Active Min,0.665,0.703,0.534,0.131
+Active Mean,0.665,0.702,0.534,0.131
+Active Max,0.664,0.702,0.534,0.13
+Init_Win_bytes_backward,0.661,0.672,0.789,-0.128
+Bwd IAT Min,0.656,0.657,0.637,0.019
+Subflow Bwd Packets,0.652,0.654,0.696,-0.044
+Total Backward Packets,0.652,0.654,0.696,-0.044
+act_data_pkt_fwd,0.65,0.647,0.761,-0.11
+ACK Flag Count,0.64,0.665,0.583,0.056
+Flow Bytes/s,0.639,0.696,0.577,0.063
+Init_Win_bytes_forward,0.638,0.615,0.814,-0.176
+Flow IAT Min,0.635,0.671,0.625,0.01
+FIN Flag Count,0.578,0.595,0.503,0.075
+Down/Up Ratio,0.574,0.599,0.642,-0.067
+min_seg_size_forward,0.556,0.556,0.685,-0.129
+URG Flag Count,0.549,0.539,0.532,0.017
+Active Std,0.549,0.553,0.566,-0.017
+Fwd IAT Min,0.547,0.509,0.648,-0.101
+Fwd Packet Length Mean,0.522,0.522,0.932,-0.41
+Avg Fwd Segment Size,0.522,0.522,0.932,-0.41
+Idle Std,0.519,0.519,0.565,-0.046
+PSH Flag Count,0.518,0.522,0.833,-0.315
+Fwd PSH Flags,0.515,0.519,0.519,-0.003
+SYN Flag Count,0.515,0.519,0.519,-0.003
+Total Length of Fwd Packets,0.51,0.523,0.914,-0.405
+Subflow Fwd Bytes,0.51,0.523,0.914,-0.405
+Fwd Packet Length Max,0.507,0.532,0.905,-0.398

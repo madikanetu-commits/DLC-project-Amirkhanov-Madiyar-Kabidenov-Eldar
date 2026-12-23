@@ -1,0 +1,85 @@
+feature,action,reason
+Flow ID,drop,identifier (5-tuple string) — memorises hosts/sessions
+Source IP,drop,identifier — attacker IP 172.16.0.1 would be a shortcut label
+Destination IP,drop,identifier — victim IP shortcut
+Source Port,drop,"ephemeral port, identifier-like"
+Destination Port,drop,"service identifier; attacks target fixed ports (80/21/22) → shortcut, does not generalise"
+Timestamp,drop,"used only for ordering/splitting, then dropped (time of capture = label shortcut)"
+Protocol,keep,behavioural flow statistic
+Flow Duration,keep,behavioural flow statistic
+Total Fwd Packets,keep,behavioural flow statistic
+Total Backward Packets,keep,behavioural flow statistic
+Total Length of Fwd Packets,keep,behavioural flow statistic
+Total Length of Bwd Packets,keep,behavioural flow statistic
+Fwd Packet Length Max,keep,behavioural flow statistic
+Fwd Packet Length Min,keep,behavioural flow statistic
+Fwd Packet Length Mean,keep,behavioural flow statistic
+Fwd Packet Length Std,keep,behavioural flow statistic
+Bwd Packet Length Max,keep,behavioural flow statistic
+Bwd Packet Length Min,keep,behavioural flow statistic
+Bwd Packet Length Mean,keep,behavioural flow statistic
+Bwd Packet Length Std,keep,behavioural flow statistic
+Flow Bytes/s,keep,behavioural flow statistic
+Flow Packets/s,keep,behavioural flow statistic
+Flow IAT Mean,keep,behavioural flow statistic
+Flow IAT Std,keep,behavioural flow statistic
+Flow IAT Max,keep,behavioural flow statistic
+Flow IAT Min,keep,behavioural flow statistic
+Fwd IAT Total,keep,behavioural flow statistic
+Fwd IAT Mean,keep,behavioural flow statistic
+Fwd IAT Std,keep,behavioural flow statistic
+Fwd IAT Max,keep,behavioural flow statistic
+Fwd IAT Min,keep,behavioural flow statistic
+Bwd IAT Total,keep,behavioural flow statistic
+Bwd IAT Mean,keep,behavioural flow statistic
+Bwd IAT Std,keep,behavioural flow statistic
+Bwd IAT Max,keep,behavioural flow statistic
+Bwd IAT Min,keep,behavioural flow statistic
+Fwd PSH Flags,keep,behavioural flow statistic
+Bwd PSH Flags,drop,constant (zero variance)
+Fwd URG Flags,drop,near-constant (99.989% one value)
+Bwd URG Flags,drop,constant (zero variance)
+Fwd Header Length,keep,behavioural flow statistic
+Bwd Header Length,keep,behavioural flow statistic
+Fwd Packets/s,keep,behavioural flow statistic
+Bwd Packets/s,keep,behavioural flow statistic
+Min Packet Length,keep,behavioural flow statistic
+Max Packet Length,keep,behavioural flow statistic
+Packet Length Mean,keep,behavioural flow statistic
+Packet Length Std,keep,behavioural flow statistic
+Packet Length Variance,keep,behavioural flow statistic
+FIN Flag Count,keep,behavioural flow statistic
+SYN Flag Count,keep,behavioural flow statistic
+RST Flag Count,drop,near-constant (99.976% one value)
+PSH Flag Count,keep,behavioural flow statistic
+ACK Flag Count,keep,behavioural flow statistic
+URG Flag Count,keep,behavioural flow statistic
+CWE Flag Count,drop,near-constant (99.989% one value)
+ECE Flag Count,drop,near-constant (99.976% one value)
+Down/Up Ratio,keep,behavioural flow statistic
+Average Packet Size,keep,behavioural flow statistic
+Avg Fwd Segment Size,keep,behavioural flow statistic
+Avg Bwd Segment Size,keep,behavioural flow statistic
+Fwd Header Length.1,drop,exact copy of 'Fwd Header Length'
+Fwd Avg Bytes/Bulk,drop,constant (zero variance)
+Fwd Avg Packets/Bulk,drop,constant (zero variance)
+Fwd Avg Bulk Rate,drop,constant (zero variance)
+Bwd Avg Bytes/Bulk,drop,constant (zero variance)
+Bwd Avg Packets/Bulk,drop,constant (zero variance)
+Bwd Avg Bulk Rate,drop,constant (zero variance)
+Subflow Fwd Packets,keep,behavioural flow statistic
+Subflow Fwd Bytes,keep,behavioural flow statistic
+Subflow Bwd Packets,keep,behavioural flow statistic
+Subflow Bwd Bytes,keep,behavioural flow statistic
+Init_Win_bytes_forward,keep,behavioural flow statistic
+Init_Win_bytes_backward,keep,behavioural flow statistic
+act_data_pkt_fwd,keep,behavioural flow statistic
+min_seg_size_forward,keep,behavioural flow statistic
+Active Mean,keep,behavioural flow statistic
+Active Std,keep,behavioural flow statistic
+Active Max,keep,behavioural flow statistic
+Active Min,keep,behavioural flow statistic
+Idle Mean,keep,behavioural flow statistic
+Idle Std,keep,behavioural flow statistic
+Idle Max,keep,behavioural flow statistic
+Idle Min,keep,behavioural flow statistic
